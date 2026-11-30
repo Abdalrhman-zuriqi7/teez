@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">تركيز</string>
+    <string name="accessibility_description">يساعد تركيز على حجب التطبيقات التي تختارها أثناء جلسة التركيز.</string>
+</resources>
